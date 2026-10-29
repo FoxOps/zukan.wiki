@@ -1,5 +1,3 @@
-# Documentation scope and verification
-
 ## Baseline
 
 - Source repository: [FoxOps/zukan](https://github.com/FoxOps/zukan).
