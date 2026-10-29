@@ -1,5 +1,3 @@
-# CSV import and export
-
 Open **Import / export**. Export produces a UTF-8, spreadsheet-friendly CSV of positive-quantity items for all games or a selected game. It is a collection interchange format; it is not a complete server backup.
 
 ## Recommended workflow
