@@ -46,7 +46,7 @@ Check the same server, issuer and account identity. Web and mobile clients must 
 
 Use **Edit my profile** to open the configured provider page. The identity provider owns those changes.
 
-## Is <Whatever TCG> supported?
+## Is `Whatever TCG` supported?
 
 If no provider is registered for that game in the documented version, then no. See [Supported games and sources](Supported-games-and-sources) for the actual list.
 
