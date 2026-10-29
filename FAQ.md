@@ -46,9 +46,9 @@ Check the same server, issuer and account identity. Web and mobile clients must 
 
 Use **Edit my profile** to open the configured provider page. The identity provider owns those changes.
 
-## Is One Piece supported?
+## Is <Whatever TCG> supported?
 
-No provider is registered for One Piece in the documented revision. See [Supported games and sources](Supported-games-and-sources) for the actual list.
+If no provider is registered for that game in the documented version, then no. See [Supported games and sources](Supported-games-and-sources) for the actual list.
 
 ## Is an import finished when the web UI starts?
 
