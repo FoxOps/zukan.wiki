@@ -1,6 +1,4 @@
-# Prices and valuation
-
-## Select the sources you use
+# Select the sources you use
 
 In **Settings → Price sources**, enable the markets displayed on card pages and in Android. The installed sources are Cardmarket (EUR), TCGplayer (USD) and CardNexus (EUR). Availability varies by game, printing and configured API keys.
 
