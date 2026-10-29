@@ -1,5 +1,3 @@
-# Getting started
-
 ## Before you begin
 
 You need a Zukan server address and an account accepted by that server. A server administrator creates local accounts; SSO accounts may be provisioned at first login by the configured identity provider. There is no general public self-registration workflow in Zukan itself.
