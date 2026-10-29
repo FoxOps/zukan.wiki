@@ -1,5 +1,3 @@
-# Managing your collection
-
 ## What an item represents
 
 A collection item belongs to one account and is identified by:
