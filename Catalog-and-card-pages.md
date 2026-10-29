@@ -1,5 +1,3 @@
-# Catalog and card pages
-
 ## Choose a game and market
 
 Open **Catalog**. The main tabs group related catalogs. Pokémon and Yu-Gi-Oh! have regional subdivisions: use the market matching the physical card. Filters depend on the selected game; a Pokémon Asia card is not an international printing merely because its name translates to the same Pokémon.
