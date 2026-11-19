@@ -98,6 +98,8 @@ Create Alembic migrations for persistent schema changes. Update both OpenAPI-gen
 
 Open an issue to discuss substantial changes before implementation. Include reproduction steps and focused tests for behavior changes. Constructive reviews, translations, documentation and new game integrations are welcome. Keep secrets and real user data out of fixtures and screenshots.
 
+Create work branches from `dev` and open pull requests into `dev`; `main` only receives releases. See [Branches and releases](https://github.com/FoxOps/zukan/blob/HEAD/CONTRIBUTING.md#branches-and-releases).
+
 ## Implementation references
 
 - [`backend/pyproject.toml`](https://github.com/FoxOps/zukan/blob/03eaecbc6228ab75cdd8aa60dbea44a9c45644d2/backend/pyproject.toml)
